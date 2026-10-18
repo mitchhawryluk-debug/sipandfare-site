@@ -1,21 +1,27 @@
-# sipandfare-website
+# Sip & Fare
 
 ## What this is
 
-_One paragraph. What does it do?_
+Sip & Fare is the platform and the business: branded rewards apps and branding for independent food and drink businesses, all running on one shared platform.
 
-## Who it is for
+This repo is the Sip & Fare marketing website, sipandfare.com.
 
-_The actual people, not "users"._
+Harubaku Coffee is Sip & Fare's first customer. It is not the product.
 
-## Goals
+## Pricing
 
-- _What finished looks like._
+Pricing is decided. The website presents it and does not change it.
 
-## Revenue
+- $500 branding
+- $500 App Store publishing
+- $55/month per location for 1–500 active customers
+- $110/month per location for 500–1000 active customers (inferred: "per location", carried over from the $55 tier)
+- Higher tiers continue upward but are not yet defined
 
-_How it makes money, or "none — personal"._
+### Open question
 
-## Major components
+- **The tier boundary at 500 is not settled.** The stated ranges (1–500 and 500–1000) overlap at exactly 500 active customers. Do not present either tier as covering 500 until the owner decides.
 
-- _Name — what it does._
+## Larger goal
+
+CYBER becomes a repeatable website-building system for Sip & Fare, its customers, future businesses and paid website-rescue work.

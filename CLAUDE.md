@@ -1,5 +1,5 @@
 # CLAUDE.md
 
-## Project knowledge
+Before working, read PROJECT.md, PLAN.md and DECISIONS.md.
 
-Before any task, read PROJECT.md, PLAN.md, DECISIONS.md, STATUS.md.
+Agents push only when the owner explicitly instructs it. Pushing main deploys to production on sipandfare.com.
