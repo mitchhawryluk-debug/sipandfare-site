@@ -5,8 +5,8 @@
 - 0 files changed, 0 insertions and 0 deletions
 - Commits: none
 
-**Worker's summary:** I wrote the four context files and `.gitignore`. Nothing is committed or pushed. Two of the brief's checks can't pass as written, because the repo changed between tasks. **Where it differs from the brief:** - **`git log -1` is `34d959d`, not `9d3d943`.** Since the last task, CYBER made two bookkeeping commits of its own: `ec6bb1c` and `34d959d`. Its auto-commit records the context files it writes, plus the task log. Local `main` is 2 ahead of `origin` and nothing was pushed. I made no commits. - **The stash holds only `docs/website-plan.md`.** The other five files were already committed and unchanged, so git had nothing of theirs to stash. Their previous versions are recoverable from commit…
+**Worker's summary:** I can't click around in the Create tab itself, but I can call the tools behind it. CYBER connects them to my session, and both loaded fine just now: - **`generate_image`**: makes an image with CYBER's local FLUX.2 engine on your GPU and saves it into the project at a path I choose, for example `assets/hero.png`. You can set the size, and things to avoid. It takes a minute or two and waits behind other GPU work. - **`generate_video`**: makes a short clip the same way, saved as something like `assets/intro.mp4`. It takes several minutes, and the engine decides how long a clip can be. I haven't actually run either one, so I don't know yet whether the engine is up or how good the results are. A…
 
-_Checked against git by CYBER's librarian, 2026-10-18 13:28._
+_Checked against git by CYBER's librarian, 2026-10-24 22:54._
 
-**Updated:** 2026-10-18 13:28
+**Updated:** 2026-10-24 16:54 (America/Denver, UTC-06:00)
